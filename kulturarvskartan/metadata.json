@@ -1,0 +1,6 @@
+{
+  "name": "Kulturarvskartan",
+  "description": "Mobilvänlig guide och checklista för Kulturarvskortets besöksmål i hela Sverige med sammanfattning, öppettider, kategorier, stadsdelar och stadssortering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
